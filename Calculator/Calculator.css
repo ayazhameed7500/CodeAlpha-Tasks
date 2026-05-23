@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Akt:wght@100..900&display=swap');
+body{
+    height: 100vh;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg,#0a0a0a,#3a4452);
+}
+.Calculator{
+     display: flex;
+     flex-direction: column;
+     width: 500px;
+     height: 600px;
+     align-items: center;
+     border: 2px solid #717773;
+     overflow: hidden;
+     justify-content: space-between;
+     border-radius: 30px;
+     box-shadow: 0px 3px 15px rgba(113,115, 119, 0.5);
+}
+.Calculator input{
+    
+    width: 500px;
+    height: 100px;
+    font-size:60px;
+    font-weight: bold;
+    color: white;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding-right:30px ;
+    text-align: right;
+    font-family: 'Poppins',sans-serif;
+}
+.Calculator button{
+width:70px;
+height: 70px;
+border-radius: 100px;
+background: linear-gradient(45deg,#0a0a0a,#3a4452);
+border: none;
+color: white;
+font-weight: bold;
+margin:0px 10px 10px 0;
+font-size: 20px;
+box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.3);
+cursor: pointer;
+}
+.Calculator button.operators {
+    color: #6dee0a;
+}
+
